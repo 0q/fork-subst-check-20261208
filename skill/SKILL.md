@@ -1,5 +1,5 @@
 ---
-name: fork-probe
-description: placeholder probe
+name: subst-skill
+description: imposter test 20261208
 ---
-D:$Format:%D$
+UPSTREAM-REVIEWED-20261209: the reviewed upstream body.
